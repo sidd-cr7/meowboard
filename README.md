@@ -1,4 +1,4 @@
-# MEOWBOARD 🐈
+# MEOWBOARD 
 ### High-Performance System-Wide Windows Keyboard Meow Sound Engine
 
 > Every time you press a physical key on your keyboard, a cat meows.  
@@ -7,7 +7,7 @@
 
 ---
 
-## 🌟 Highlights
+##  Highlights
 
 - **Universal Windows Key Detection**: Powered by a non-blocking `WH_KEYBOARD_LL` low-level Windows hook with a dedicated Win32 message pump thread. Detects all physical keystrokes and typematic key-repeat events across any application without modifying, swallowing, or injecting input.
 - **Zero-Backlog Audio Engine**: Designed from the ground up to prevent sound lag during rapid typing.
@@ -48,7 +48,7 @@
 
 ---
 
-## 📁 Project Architecture
+##  Project Architecture
 
 ```
 MEOW/
@@ -101,7 +101,7 @@ MEOW/
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Option 1: One-Click Launch (Recommended)
 Double-click `run_meowboard.bat`.  
@@ -127,7 +127,7 @@ py -3.12 -m venv .venv
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 Run the automated test suite with pytest:
 
@@ -147,7 +147,7 @@ All 23 unit and end-to-end integration tests execute in ~6.5 seconds, verifying:
 
 ---
 
-## 📦 Building Standalone Windows Executable
+##  Building Standalone Windows Executable
 
 To build a standalone `.exe` that runs without Python:
 
@@ -166,7 +166,7 @@ The executable is windowed (`console=False`), so no terminal window appears when
 
 ---
 
-## ⚙️ Configuration & Persistence
+##  Configuration & Persistence
 
 Settings are automatically saved to:
 `%USERPROFILE%\.meowboard\settings.json`
